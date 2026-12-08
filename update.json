@@ -1,1 +1,7 @@
-
+{
+  "versionCode": 43,
+  "versionName": "2.9.7",
+  "apkUrl": "https://github.com/afkashnik111/updates/releases/download/v2.9.7/app-debug.apk",
+  "sha256": "5c9ed269a9038cb3ffff29c2d51c172d11e35f32925e9f538f24f195878ecb55",
+  "notes": "Собственный источник обновлений"
+}
