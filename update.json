@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "2.9.13",
-  "apkUrl": "https://github.com/afkashnik111/updates/releases/download/v2.9.13/app-release.apk",
-  "sha256": "3a7b53d7f8d5de1c6fb5fb638c91724cdd762b8ac8d64f40071de76401eb6909",
-  "notes": "Исправлен перенос ответов ЦДЗ с ручной проверкой."
+  "versionCode": 53,
+  "versionName": "2.9.17",
+  "apkUrl": "https://github.com/afkashnik111/updates/releases/download/v2.9.17/app-release.apk",
+  "sha256": "3e7282b532283dfa4d9afe186416b56909f376f88c5e75efe379b2bc3ae38c41",
+  "notes": "Проверка ответов ЦДЗ и прикреплённых файлов."
 }
